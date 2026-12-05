@@ -7,7 +7,7 @@ I'm interested in **reliable distributed systems**: how failures spread across s
 
 - Running and upgrading **OpenShift / Kubernetes** clusters for enterprise workloads
 - Building **Jenkins, GitLab CI and GitHub Actions** pipelines
-- **GitOps** with Argo CD and **infrastructure as code** with Terraform
+- **GitOps** with Argo CD, and **infrastructure as code** with Terraform in my personal projects
 - **Observability** with Prometheus, Grafana, Loki and OpenTelemetry
 
 ## Featured projects
@@ -25,7 +25,7 @@ A Python CLI that finds unhealthy pods, diagnoses them with deterministic rules 
 - Dry run by default, action allowlist, protected namespaces, bounded scaling, least-privilege RBAC
 - Tested with pytest, packaged as a hardened container and CronJob, image built and Trivy-scanned in CI
 
-### [terraform-aws-eks-platform: Production-Style EKS with Terraform](https://github.com/teja-reddy43/terraform-aws-eks-platform)
+### [terraform-aws-eks-platform: Modular EKS with Terraform](https://github.com/teja-reddy43/terraform-aws-eks-platform)
 Reusable Terraform modules for a multi-AZ VPC and a hardened Amazon EKS cluster:
 - VPC built from scratch: public/private subnets, NAT, per-AZ routing, flow logs
 - EKS with KMS-encrypted secrets, control plane audit logs, IRSA, private nodes with SSM access
