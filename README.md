@@ -1,35 +1,46 @@
-# Hi 👋 I'm Teja Reddy
+# Hi, I'm Teja Reddy 👋
 
-🚀 Cloud & DevOps Engineer with 2+ years of hands-on experience in cloud-native infrastructure, CI/CD automation, and container orchestration.
+Cloud infrastructure engineer at **PwC, Hyderabad**, working on Kubernetes, Red Hat OpenShift, CI/CD and AWS.
+I'm interested in **reliable distributed systems**: how failures spread across services, and how platforms can detect and recover from them safely.
 
-Currently working on designing and managing scalable infrastructure solutions, implementing DevSecOps best practices, and automating deployment pipelines to improve system reliability and efficiency.
+## What I work on
 
-## 💼 Professional Experience
-- Managing Linux-based servers and cloud environments
-- Working with container platforms and Kubernetes clusters
-- Implementing CI/CD pipelines using GitHub Actions and Jenkins
-- Handling Docker image builds, container troubleshooting, and deployments
-- Performing infrastructure automation and configuration management
-- Supporting production workloads and resolving environment-level issues
+- Running and upgrading **OpenShift / Kubernetes** clusters for enterprise workloads
+- Building **Jenkins, GitLab CI and GitHub Actions** pipelines
+- **GitOps** with Argo CD and **infrastructure as code** with Terraform
+- **Observability** with Prometheus, Grafana, Loki and OpenTelemetry
 
-## 🛠 Tech Stack & Tools
-- Linux & Shell Scripting
-- Git & GitHub
-- Docker & Kubernetes
-- Terraform & Infrastructure as Code
-- CI/CD (GitHub Actions, Jenkins)
-- Cloud Platforms (AWS / Cloud-native environments)
-- Monitoring & Troubleshooting
+## Featured projects
 
-## 🌱 Currently Learning
-- Advanced Kubernetes & Platform Engineering
-- Cloud Architecture & System Design
-- DevSecOps automation practices
-- Optimizing CI/CD pipelines for scalability
+### [SecureCloud: Cloud-Native DevSecOps and GitOps Platform](https://github.com/teja-reddy43/securecloud-devsecops)
+A FastAPI service delivered end to end through a secure pipeline:
+- GitHub Actions CI with tests and security scanning (Gitleaks, Semgrep, Trivy, Checkov), images published to GHCR
+- Kubernetes deployment with health probes, resource limits and hardened security settings, synced by Argo CD
+- AWS networking provisioned with Terraform
+- Metrics, alerts, dashboards, logs and traces with Prometheus, Grafana, Loki, Grafana Alloy, OpenTelemetry and Tempo
 
-## 🎯 Career Focus
-Building secure, scalable, and automated cloud infrastructure while continuously improving problem-solving and system design skills.
+### [AI-Ops-Agent: Kubernetes Diagnosis with Guarded Auto-Remediation](https://github.com/teja-reddy43/AI-Ops-Agent)
+A Python CLI that finds unhealthy pods, diagnoses them with deterministic rules first and Claude second, and only applies allowlisted fixes:
+- Rules for OOMKilled, ImagePullBackOff, missing Secrets/ConfigMaps, unschedulable pods and dependency crash loops
+- Dry run by default, action allowlist, protected namespaces, bounded scaling, least-privilege RBAC
+- Tested with pytest, packaged as a hardened container and CronJob, image built and Trivy-scanned in CI
 
----
+## Tech stack
 
-📌 I use GitHub to document my learning, build DevOps projects, and showcase real-world infrastructure implementations.
+**Cloud:** AWS (EC2, S3, EKS, IAM, CloudWatch), Azure, IBM Cloud
+**Containers:** Docker, Kubernetes, Red Hat OpenShift, Helm
+**CI/CD and IaC:** Jenkins, GitLab CI, GitHub Actions, Argo CD, Terraform
+**Security:** Trivy, Semgrep, Gitleaks, Checkov
+**Observability:** Prometheus, Grafana, Loki, OpenTelemetry, Tempo
+**AI:** Claude API (Anthropic), LLM-assisted operations
+**Languages:** Python, Bash, JavaScript, SQL
+
+## Certifications
+
+AWS Certified Solutions Architect – Associate · Microsoft Azure Fundamentals (AZ-900) · OCI 2025 AI Foundations Associate
+
+## Learning repos
+
+Some repositories here are forks I used to learn Docker, Jenkins, Terraform and Python for DevOps. My own work is pinned above.
+
+📫 peesariteja71@gmail.com
