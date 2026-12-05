@@ -25,6 +25,12 @@ A Python CLI that finds unhealthy pods, diagnoses them with deterministic rules 
 - Dry run by default, action allowlist, protected namespaces, bounded scaling, least-privilege RBAC
 - Tested with pytest, packaged as a hardened container and CronJob, image built and Trivy-scanned in CI
 
+### [terraform-aws-eks-platform: Production-Style EKS with Terraform](https://github.com/teja-reddy43/terraform-aws-eks-platform)
+Reusable Terraform modules for a multi-AZ VPC and a hardened Amazon EKS cluster:
+- VPC built from scratch: public/private subnets, NAT, per-AZ routing, flow logs
+- EKS with KMS-encrypted secrets, control plane audit logs, IRSA, private nodes with SSM access
+- CI with terraform fmt, validate, TFLint and Checkov on every pull request
+
 ## Tech stack
 
 **Cloud:** AWS (EC2, S3, EKS, IAM, CloudWatch), Azure, IBM Cloud
